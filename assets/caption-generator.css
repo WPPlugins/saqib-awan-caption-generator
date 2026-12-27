@@ -1,0 +1,132 @@
+.saqib-awan-caption-generator {
+	border: 1px solid #e5e0ea;
+	border-radius: 16px;
+	padding: 20px;
+	margin: 24px 0;
+	background: #fffaf5;
+	color: #29313a;
+	font-size: 18px;
+	line-height: 1.55;
+	box-sizing: border-box;
+}
+
+.saqib-awan-caption-generator *,
+.saqib-awan-caption-generator *::before,
+.saqib-awan-caption-generator *::after {
+	box-sizing: border-box;
+}
+
+.saqib-awan-caption-generator__moods {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-bottom: 16px;
+}
+
+.saqib-awan-caption-generator__mood {
+	border: 1px solid #d8cfdf;
+	background: #ffffff;
+	color: #29313a;
+	border-radius: 999px;
+	padding: 7px 16px;
+	font-size: 16px;
+	cursor: pointer;
+}
+
+.saqib-awan-caption-generator__mood:hover,
+.saqib-awan-caption-generator__mood:focus-visible {
+	border-color: #ae1820;
+	outline: 2px solid rgba(174, 24, 32, 0.25);
+	outline-offset: 1px;
+}
+
+.saqib-awan-caption-generator__mood.is-active {
+	background: linear-gradient(90deg, #f59e0b, #ec4899, #8b5cf6);
+	border-color: transparent;
+	color: #ffffff;
+	font-weight: 600;
+}
+
+.saqib-awan-caption-generator__output {
+	min-height: 56px;
+	margin: 0 0 16px;
+	padding: 16px;
+	background: #ffffff;
+	border: 1px dashed #d8cfdf;
+	border-radius: 12px;
+	font-size: 20px;
+	white-space: pre-line;
+	word-break: break-word;
+}
+
+.saqib-awan-caption-generator__actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+
+.saqib-awan-caption-generator__generate,
+.saqib-awan-caption-generator__copy {
+	border: 0;
+	border-radius: 999px;
+	padding: 11px 22px;
+	font-size: 16px;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.saqib-awan-caption-generator__generate {
+	background: #ae1820;
+	color: #ffffff;
+}
+
+.saqib-awan-caption-generator__copy {
+	background: #29313a;
+	color: #ffffff;
+}
+
+.saqib-awan-caption-generator__generate:hover,
+.saqib-awan-caption-generator__copy:hover,
+.saqib-awan-caption-generator__generate:focus-visible,
+.saqib-awan-caption-generator__copy:focus-visible {
+	opacity: 0.9;
+	outline: 2px solid rgba(41, 49, 58, 0.35);
+	outline-offset: 2px;
+}
+
+.saqib-awan-caption-generator__status {
+	min-height: 24px;
+	margin: 10px 0 0;
+	font-size: 15px;
+	color: #166534;
+}
+
+.saqib-awan-caption-generator__status.is-success {
+	color: #166534;
+}
+
+.saqib-awan-caption-generator__status.is-error {
+	color: #b91c1c;
+	font-weight: 600;
+}
+
+.saqib-awan-caption-generator__credit {
+	margin: 6px 0 0;
+	font-size: 14px;
+	color: #5b6470;
+}
+
+.saqib-awan-caption-generator__credit a {
+	color: #ae1820;
+}
+
+@media (max-width: 600px) {
+	.saqib-awan-caption-generator {
+		padding: 16px;
+	}
+
+	.saqib-awan-caption-generator__generate,
+	.saqib-awan-caption-generator__copy {
+		flex: 1 1 auto;
+	}
+}
